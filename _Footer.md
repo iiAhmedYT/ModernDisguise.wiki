@@ -1,0 +1,1 @@
+Please note this wiki is still under development, If you have any issue or any question you can ask me on [Discord](https://discord.gg/Tcjb95VMER)

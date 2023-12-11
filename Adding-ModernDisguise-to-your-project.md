@@ -20,8 +20,8 @@ and then add this dependancy:
 ```
 Make sure you have the maven shade plugin in order for it to be included in your jar file.
 
-### Relocating
-and you can relocate them as well, here's an example maven-shade-plugin config:
+### Shading & Relocating
+You can relocate them as well, here's an example maven-shade-plugin config:
 ```xml
 <configuration>
     <filters>
@@ -58,7 +58,7 @@ dependencies {
     implementation 'dev.iiahmed:ModernDisguise:2.5'
 }
 ```
-### Relocating
+### Shadowing & Relocating
 SOON.
 
 make sure you use the shadowJar plugin in order to include the library in your jar.

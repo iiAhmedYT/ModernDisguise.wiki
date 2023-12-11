@@ -1,4 +1,5 @@
-### Maven
+## Maven 📕
+### Adding to the POM
 Add this repo to your repositories:
 
 ```xml
@@ -17,6 +18,9 @@ and then add this dependancy:
     <scope>compile</scope>
 </dependency>
 ```
+Make sure you have the maven shade plugin in order for it to be included in your jar file.
+
+### Relocating
 and you can relocate them as well, here's an example maven-shade-plugin config:
 ```xml
 <configuration>
@@ -36,7 +40,8 @@ and you can relocate them as well, here's an example maven-shade-plugin config:
     </relocations>
 </configuration>
 ```
-### Gradle
+## Gradle 💻
+### Adding to the build file
 Add this repo to your repositories block:
 ```groovy
 repositories {
@@ -52,4 +57,9 @@ and then add dependency:
 dependencies {
     implementation 'dev.iiahmed:ModernDisguise:2.5'
 }
+
+### Relocating
+SOON.
+
+make sure you use the shadowJar plugin in order to include the library in your jar.
 ```

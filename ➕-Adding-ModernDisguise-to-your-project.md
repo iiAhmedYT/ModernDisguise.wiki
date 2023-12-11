@@ -57,9 +57,8 @@ and then add dependency:
 dependencies {
     implementation 'dev.iiahmed:ModernDisguise:2.5'
 }
-
+```
 ### Relocating
 SOON.
 
 make sure you use the shadowJar plugin in order to include the library in your jar.
-```
